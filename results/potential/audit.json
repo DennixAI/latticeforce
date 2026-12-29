@@ -1,0 +1,35 @@
+{
+  "train": {
+    "materials": 131534,
+    "reduced_formulas": 90379,
+    "elements": 89,
+    "unseen_elements": [],
+    "frames": 1423568,
+    "atoms": 44545980,
+    "directed_edges": 1138347106,
+    "moments": 7170255,
+    "edgeless_frames": 841
+  },
+  "validation": {
+    "materials": 7149,
+    "reduced_formulas": 4909,
+    "elements": 85,
+    "unseen_elements": [],
+    "frames": 77898,
+    "atoms": 2388618,
+    "directed_edges": 61510068,
+    "moments": 389008,
+    "edgeless_frames": 5
+  },
+  "test": {
+    "materials": 7240,
+    "reduced_formulas": 5039,
+    "elements": 86,
+    "unseen_elements": [],
+    "frames": 78929,
+    "atoms": 2361062,
+    "directed_edges": 60675396,
+    "moments": 385570,
+    "edgeless_frames": 0
+  }
+}

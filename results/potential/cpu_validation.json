@@ -1,0 +1,10 @@
+{
+  "mae": {
+    "energy_eV_per_atom": 0.028817444051611987,
+    "force_eV_per_A": 0.07412290203468264,
+    "stress_GPa": 0.3825560807025517,
+    "moment_muB": 0.026708575643920384
+  },
+  "device": "Apple M2 Max CPU",
+  "frames": 78929
+}

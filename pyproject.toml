@@ -1,0 +1,24 @@
+[project]
+name = "entalpic"
+version = "0.1.0"
+description = "Periodic graph networks for interatomic potentials, relaxation and elasticity"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "ase>=3.25,<4",
+    "matplotlib>=3.9,<4",
+    "matscipy>=1.2,<2",
+    "numpy>=2,<3",
+    "orjson>=3.10,<4",
+    "scipy>=1.12,<2",
+    "torch>=2.7,<3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

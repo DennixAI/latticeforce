@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2NbSnO6
+_chemical_formula_sum              "Sr2 Nb1 Sn1 O6"
+_cell_length_a       5.8190562273991615
+_cell_length_b       5.8190562273991615
+_cell_length_c       5.8190562273991615
+_cell_angle_alpha    59.99999999999999
+_cell_angle_beta     59.99999999999999
+_cell_angle_gamma    59.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.25  0.25  1.0000
+  Sr  Sr2       1.0  0.7499999710283958  0.7499999710283958  0.7499999710283958  1.0000
+  Nb  Nb1       1.0  0.0  0.0  0.0  1.0000
+  Sn  Sn1       1.0  0.5  0.5  0.5  1.0000
+  O   O1        1.0  0.749983022639918  0.25001697736008194  0.25001697736008194  1.0000
+  O   O2        1.0  0.2500170063316863  0.7499829936683139  0.7499829936683138  1.0000
+  O   O3        1.0  0.7499829936683139  0.2500170063316863  0.7499829936683138  1.0000
+  O   O4        1.0  0.25001697736008194  0.749983022639918  0.25001697736008194  1.0000
+  O   O5        1.0  0.7499829936683138  0.7499829936683138  0.25001700633168616  1.0000
+  O   O6        1.0  0.25001697736008205  0.25001697736008205  0.749983022639918  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       F6KMnCs2
+_chemical_formula_sum              "F6 K1 Mn1 Cs2"
+_cell_length_a       6.515351942751614
+_cell_length_b       6.515351981512669
+_cell_length_c       6.51535177230835
+_cell_angle_alpha    60.000001062171805
+_cell_angle_beta     60.00000086537425
+_cell_angle_gamma    60.00000147259529
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  F   F1        1.0  0.7842959821403783  0.7842958687836193  0.21570407453800117  1.0000
+  F   F2        1.0  0.21570409110796313  0.7842958687836193  0.21570405095129563  1.0000
+  F   F3        1.0  0.7842958965160182  0.21570404158133785  0.7842959268675256  1.0000
+  F   F4        1.0  0.21570409110796313  0.7842958687836193  0.7842959159704124  1.0000
+  F   F5        1.0  0.21570406886515048  0.21570404158133785  0.7842959447767559  1.0000
+  F   F6        1.0  0.7842958965160182  0.21570404158133785  0.21570406184840882  1.0000
+  K   K1        1.0  0.4999999788728175  0.5  0.5000000105635913  1.0000
+  Mn  Mn1       1.0  0.0  0.0  0.0  1.0000
+  Cs  Cs1       1.0  0.7500000180331778  0.7499999775912393  0.7499999655944366  1.0000
+  Cs  Cs2       1.0  0.24999998943640875  0.25  0.25000000528179567  1.0000

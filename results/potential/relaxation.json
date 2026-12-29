@@ -1,0 +1,9 @@
+{
+  "eligible_formulas": 1332,
+  "sample": 100,
+  "improved": 76,
+  "converged": 100,
+  "median_initial_A": 0.12694895344139967,
+  "median_final_A": 0.032621429920097714,
+  "worst_final_A": 1.073258706762562
+}

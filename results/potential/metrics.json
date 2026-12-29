@@ -1,0 +1,28 @@
+{
+  "mae": {
+    "energy_eV_per_atom": 0.028814450705127996,
+    "force_eV_per_A": 0.0741306475958937,
+    "stress_GPa": 0.38256158847409816,
+    "moment_muB": 0.02670705381832167
+  },
+  "baseline_mae": {
+    "energy_eV_per_atom": 0.5231810234843213,
+    "force_eV_per_A": 0.16227649164238644,
+    "stress_GPa": 0.73279109567549,
+    "moment_muB": 0.23422329588500587
+  },
+  "label_counts": {
+    "energy_eV_per_atom": 78929,
+    "force_eV_per_A": 7083186,
+    "stress_GPa": 710361,
+    "moment_muB": 385570
+  },
+  "active_frames": {
+    "count": 21356,
+    "frame_mean_force_mae": 0.11196863651275635,
+    "zero_mae": 0.39745578169822693
+  },
+  "epoch": 12,
+  "elapsed_seconds": 1723.235677054,
+  "peak_allocated_gib": 20.760128021240234
+}

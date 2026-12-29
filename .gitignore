@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.*
+!.env.example
+.kaggle/
+.modal.toml
+.work/
+data/
+runs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
